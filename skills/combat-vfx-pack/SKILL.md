@@ -14,6 +14,8 @@ The pack has 96 effect templates and 5 weapon-trail templates (2,073 particle em
 - `reference/vfx-catalog.json`: the same data plus texture asset IDs and showcase positions, for scripts.
 - `reference/vfx-breakdown.md`: the study of the pack. It covers how the effects are built, starting values per layer type, effect families, the most reused textures, and a layer-by-layer breakdown of every effect. Read it before building or tuning an effect of your own.
 - `reference/vfx-breakdown.json`: every layer of every effect with its role, timing and key settings.
+- `reference/vfx-visual-study.md`: what every effect actually looks like. It has a Studio render of each one frozen at three moments, notes on what you see, best picks by use (M1 hits, ults, slashes, landings, auras...), and bugs found while rendering. **Start here when picking an effect.**
+- `reference/visuals/`: the renders. There is one image per effect in `effects/`, contact sheets of 12 effects each, and `notes.tsv`.
 - `reference/vfx-timelines.png`: one chart showing when each layer type is visible in all 96 effects.
 - `scripts/VFXPlayer.lua`: client ModuleScript that plays a template by name.
 - `scripts/RenameTemplates.lua`: one-time Command Bar script that names the templates `VFX_001`… / `TRAIL_01`… to match the catalog.
@@ -22,6 +24,7 @@ The pack has 96 effect templates and 5 weapon-trail templates (2,073 particle em
   2. `python3 tools/catalog.py tree.json reference/vfx-catalog.json reference/vfx-catalog.md`
   3. `python3 tools/breakdown.py tree.json reference/vfx-catalog.json reference/vfx-breakdown.md reference/vfx-breakdown.json`
   4. `python3 tools/timeline_chart.py reference/vfx-breakdown.json reference/vfx-timelines.png`
+  5. After new Studio captures (`VFX_###.jpg`, three frozen copies left to right): `python3 tools/visual_sheets.py <captures> reference/visuals/notes.tsv reference/vfx-breakdown.json reference/visuals`
 
 ## One-time setup in Studio
 
@@ -66,7 +69,8 @@ VFXPlayer.Play("TRAIL_05", sword.Handle.CFrame, { AttachTo = sword.Handle, Lifet
 
 ## Picking an effect
 
-1. Open `reference/vfx-catalog.md` and filter by kind and colour.
+1. Open `reference/vfx-visual-study.md` and use its "Best picks by use" table and renders. The catalog below is the numeric view.
+   Open `reference/vfx-catalog.md` to filter by kind and colour.
    - **light hit** (14): M1 / basic attack hits.
    - **medium impact** (40): heavy hits, finishers, landings, ground slams.
    - **heavy impact / ult** (35): ults and awakening moves. Some have more than 100 emitters, so only play a few at once.
@@ -89,6 +93,13 @@ Full numbers are in `reference/vfx-breakdown.md`.
 - **Dark layers.** Negative LightEmission (-1 to -5) on about 390 emitters gives the black contrast under bright cores.
 - **Flat sprites.** VelocityPerpendicular orientation with a near-zero Speed lays rings and crescents flat, aimed along the emission direction.
 - **Snap.** Drag stops fast bursts, Squash turns sprites into streaks, and the `TimeScale_*` attributes add a slow-motion moment.
+
+## Known bugs in the pack
+
+- Two textures fail to load (`106926966774026` isn't approved for your game; `14687560696` also fails). They show as white squares in VFX_002, 045, 046 and 088. Replace or delete those emitters.
+- Ten templates (002, 008, 018, 019, 020, 033, 034, 047, 051, 074) hold a nested Part. Move every BasePart when you place a clone, not just the root.
+- 045, 046, 086 and 092 are directional. Aim the CFrame along the attack.
+- 018, 022 and 050 peak late (about 0.9 s), so fire them slightly early.
 
 ## Performance rules
 

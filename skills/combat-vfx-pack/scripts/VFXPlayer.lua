@@ -146,17 +146,37 @@ function VFXPlayer.Play(name: string, at: CFrame, opts: PlayOptions?): Instance?
 	fx.CanQuery = false
 	fx.CanTouch = false
 	fx.CastShadow = false
+	-- Some templates hold nested Parts that aren't welded to the root, so move every part
+	-- by the same offset, or the nested ones stay behind at the template's original spot.
+	local origin = (template :: BasePart).CFrame
+	for _, d in fx:GetDescendants() do
+		if d:IsA("BasePart") then
+			d.CFrame = at * origin:ToObjectSpace(d.CFrame)
+			d.Transparency = 1
+			d.CanCollide = false
+			d.CanQuery = false
+			d.CanTouch = false
+		end
+	end
 	fx.CFrame = at
 
-	if o.AttachTo then
-		fx.Anchored = false
-		fx.Massless = true
-		local weld = Instance.new("WeldConstraint")
-		weld.Part0 = o.AttachTo
-		weld.Part1 = fx
-		weld.Parent = fx
-	else
-		fx.Anchored = true
+	local parts: { BasePart } = { fx }
+	for _, d in fx:GetDescendants() do
+		if d:IsA("BasePart") then
+			table.insert(parts, d)
+		end
+	end
+	for _, p in parts do
+		if o.AttachTo then
+			p.Anchored = false
+			p.Massless = true
+			local weld = Instance.new("WeldConstraint")
+			weld.Part0 = o.AttachTo
+			weld.Part1 = p
+			weld.Parent = p
+		else
+			p.Anchored = true
+		end
 	end
 
 	fx.Parent = effectsFolder

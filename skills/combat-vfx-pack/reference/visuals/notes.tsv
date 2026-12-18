@@ -1,0 +1,96 @@
+VFX_001	Earth slam in white: a pillar of white god-rays and star glints over a bright core, then a dome of white smoke with rock debris and a thin ground ring; soft smoke puffs linger.
+VFX_002	White shard starburst: a bright white needle explosion with ink flecks, then a small crater of debris and a fading ground ring. Some of its smoke and ring layers use textures that fail to load (see Bugs).
+VFX_003	Manga ink impact: jagged white and black spikes with black shards flying out, then a see-through dome shockwave over a black crack star on the ground.
+VFX_004	Ground-crack landing: a black spider-web crack decal, then cartoon brown dust clouds with ink outlines puff up while a faint ring spreads. Quiet, with no flash. Good for landings and stomps.
+VFX_005	Blood or red-energy splash: a red spiky burst with a black/white spike at its centre, then red droplets and splatter fly out over a dark crack. Crimson hit, Power or Sukuna style.
+VFX_006	Dust kick: small white puffs, then a brown outlined dust cloud inside two wide wind rings on the ground. A dash or landing ring.
+VFX_007	Toxic poof: a white cartoon cloud bursts with green droplets, then grey outlined smoke and a flicker of orange fire spikes. Poison or acid hit, or a comedic explosion.
+VFX_008	Ink pillar impact: a tall white flame spike with black ink edges inside white crescent swirls, then a glassy dome shockwave over a black ground splat with dark dust. A heavy ground punch.
+VFX_009	Pink-red spark starburst: a dense ball of pink streaks with a white-hot core, looking the same in all three frames (it keeps emitting). A crit or energy hit.
+VFX_010	Red crit glint: a sharp red four-point star flare with thin crescent swooshes, gone almost at once and leaving a small dark-red splat. The one-shot version of 009's look, sized for an M1.
+VFX_011	Yellow lightning hit: a jagged yellow and black spike burst, then black shard specks and a small rainbow-sheen distortion bubble that fades. Electric M1 hit.
+VFX_012	Same hit as 011 in white and black (manga ink): a spike burst, ink specks and a glassy ripple ring. A neutral M1 hit.
+VFX_013	Same hit as 011 in red and black: a red spike burst, then ink specks and a red-rimmed ripple. Red-themed M1 hit.
+VFX_014	Ground-skid impact: a flat white flash line hugging the ground with an X of crossed light blades, then rocks and streaks kicked up and a ground ripple. Wide and low, for a slam or slide.
+VFX_015	Lighter version of 014: the same flat ground flash and kicked-up debris with a ground swirl, but fewer rocks.
+VFX_016	Dark slam: black ink flame tongues and splatter over a black crack star, then brown outlined dust and wind rings. Shadow or cursed-energy ground hit, all negative-LightEmission ink.
+VFX_017	White crystal burst: a hard-edged white starburst of blades with a soft halo, then glassy crescent dome arcs and ink streaks that fade into arcs. A clean heavy punch, glassy rather than smoky.
+VFX_018	Delayed build-up blast: starts as a small white puff, then grows into a white and black ink explosion with crescent swirls, sparks and debris arcs at 0.3 to 0.9 s. It uses EmitDelay, so it peaks late. Good for a charged finisher.
+VFX_019	Ground spike eruption: a row of white ink-outlined rock spikes bursts up with a white flash and upward light streaks. At 0.3 s only a white geyser glow shows; the spikes return by 0.9 s (they re-emit). Earth spikes or an ice wall.
+VFX_020	Angled version of 019: the same white spike cluster and flash, tilted, with diagonal light streaks. Spikes burst out sideways, like a directional ground attack.
+VFX_021	Twin of 017: a white blade starburst with black ink shards, then crescent dome arcs and ink streaks, fading to a single arc.
+VFX_022	Delayed ink spark: a small white spark that grows into black ink flames and white star blades, peaking late (0.3 to 0.9 s). A small charged or cursed hit.
+VFX_023	Ink star hit: a big white needle starburst with a black ink core, then black dots and white slivers scattering out. A classic manga punch hit; reads instantly.
+VFX_024	White hit spark: a pinpoint that snaps into a white needle starburst inside a glowing ring, then a soft white halo ring that fades. Clean M1 hit or parry flash.
+VFX_025	Gold version of 024: a warm yellow needle starburst with jagged gold flecks in a ring, then a warm halo. Gold M1 hit, coin or holy-light ping.
+VFX_026	Orange fire pop: a small orange flame starburst with a ragged flame ring, then a soft orange glow puff. Fire M1 hit or ember impact.
+VFX_027	Blood splat: dark-red splatter clumps that spray and drift apart, with no glow. A gore or bleed hit (the first frame was empty in this capture; it starts a frame late).
+VFX_028	Red energy pop: a red spiky ring burst that swells into a soft red glow orb with a faint dark swirl. A red ki or blood-magic hit.
+VFX_029	Hot version of 028: a white-hot core inside a red spiky ring, swelling to a big white-pink glow. A stronger red energy hit.
+VFX_030	Orange version of 028/029: a gold-orange spiky ring burst swelling into a warm orange glow with a bright star core and dark swirl. A fire or ki hit.
+VFX_031	Red slash X: thin red blade streaks crossing in an asterisk, gone in about 0.15 s. A sword-cut hit marker; pairs well under a slash trail.
+VFX_032	Single red slash line: one thin red cut streak with a small pink ring at the contact point. A quick sword M1 hit.
+VFX_033	Wind vortex: a white star flash at the centre with flat wind rings, then many swirling white wind rings spreading outward along the ground with flecks. A tornado, dash-start or air-pressure ring.
+VFX_034	Speed wisps (looping aura): small white and black horizontal streak wisps flickering in place. A speed or dash aura; attach it to a moving character.
+VFX_035	Red explosion: a red and white spike starburst with flecks, then a dark-rimmed red fireball cloud with sparks, fading to a red haze with embers. A red ki blast impact.
+VFX_036	Orange/gold version of 035: a gold spike starburst, then a warm smoky fireball with sparks, fading to embers. Fire or golden ki blast.
+VFX_037	Blue version of 035: an icy blue-white spike burst with bubbles, then a blue-violet cloud with sparkles fading to blue haze. Ice, water or blue energy blast.
+VFX_038	Fire cross spark: an orange four-point flare that sprays fire sparks and grey smoke puffs, and keeps sparking at 0.9 s. Fire sword hit, gunshot or metal clash.
+VFX_039	Red-white whirlwind: wide flat spiral rings of white and hot-pink streaks spinning outward on the ground. A spin attack or vortex; bigger than its numbers suggest, so the three frames overlap.
+VFX_040	Pink crescent slash: a curved white-hot crescent with a pink-red rim and a dark smoke wisp, sweeping and fading. A sword slash; aim the template along the swing.
+VFX_041	Thin crescent slash: a white and pink curved arc, then a dark-red arc with black edges as it fades. A sharp sword cut or claw swipe.
+VFX_042	Pink spin ring: a flat hot-pink and white ring swirl lying on the ground that spins and opens, with a black-red trailing arc at the end. A spin-slash or whirlwind kick.
+VFX_043	White ink spin ring: a flat white and black ink ring swirl that unwinds into faint wind circles by 0.3 s. A neutral spin attack or landing swirl.
+VFX_044	Curved-beam slash: a white beam crescent swirl around a black and white ink blade spike, fading to faint arcs. The pack's only Beam-built slash; a thrust or stab hit.
+VFX_045	Directional thrust burst: a white spiky ring with ink blades and a long white lance streak shooting to one side, leaving a dark heart-shaped double swirl on the ground. A lunge or dash-strike; it plays along the template's facing. Two layers use the broken texture.
+VFX_046	Lighter thrust: a small ink spike at the origin with two white streak trails shooting out, then a dark ground swirl. A dash-punch or quick lunge. Also hit by the broken texture.
+VFX_047	Ice or glass shatter: white needle shards spike up in a cluster, then white frost chunks and mist spread on the ground. Ice spikes, a glass break or a frost landing.
+VFX_048	Rising light dome (looping aura): nothing at first, then a translucent half-dome of white light rays grows from the ground. A power-up, charge or shield-up aura.
+VFX_049	Plain white star pop: a flat white eight-point star flash, then a few white flecks; gone by 0.9 s. A simple M1 hit or block ping (looping layers, so it keeps flickering if left on).
+VFX_050	Wind-ball hit: a tiny spark that grows into a ball of white wind swirls with ink specks and a white lance streak at 0.9 s. It builds late; a wind or air-pressure punch.
+VFX_051	Big glass-shatter blast: a white dome of crescent arcs over a bright core with debris, then wide fields of white shard starbursts and mist. Large and showy, a heavy finisher; it spans about 60 studs.
+VFX_052	White slash streaks: two or three huge thin white blade streaks crossing, gone in about 0.1 s. A sword-slash hit flash; big on screen.
+VFX_053	Red version of 052: thick red-white blade streaks, gone in about 0.1 s. A red sword-slash hit.
+VFX_054	White wind burst: a small flash in a ball of white wind arcs that expands into a bigger swirl. An air or wind hit, or a dash-impact cloud.
+VFX_055	Pink shockwave hit: a pink-white ray burst with a dark ring and a glowing rune-like core, then a thin white ring and pink spark streaks flying out. A strong punch hit with a pressure ring; a cursed or magic punch.
+VFX_056	Blood burst: a black and red spiky splat that turns into a dark-red blood mist cloud with red droplets and a red glint. A gore hit or Blood Devil-style move.
+VFX_057	White ground swirl: a flat bright white crescent swirl on the ground that unwinds into faint wind rings. A dash start, landing or sweep kick.
+VFX_058	Ground swirl, a fuller version of 057: a double white crescent swirl on the ground fading into wind rings. Landing, sweep or spin start.
+VFX_059	Tilted crescent swoosh: a single bright white crescent tilted up off the ground, fading to wind rings. An upward sweep or uppercut swoosh (the same family as 057/058, rotated).
+VFX_060	Twin of 001 (earth slam): a white god-ray pillar with star glints, a white smoke dome with rocks, and a ring with sparkles lingering.
+VFX_061	Tilted crescent swoosh, nearly identical to 059: a white crescent arc fading to wind rings. A swing or uppercut trail.
+VFX_062	Same as 061 (a family duplicate): a tilted white crescent swoosh. Keep one of 059/061/062.
+VFX_063	Glass orb impact: a translucent glass bubble with ink ring swirls around it and dark wisps, then thin orbit rings and floating motes. A distortion-bubble hit (your vfx-sfx quality bar's "distortion bubble"); a barrier, shield break or ki-ball impact.
+VFX_064	Vertical ink ring swoosh: an upright white and black crescent ring with a crossing streak, fading to faint rings. An uppercut or vertical slash arc.
+VFX_065	Flat ink ring swoosh: a horizontal white ring arc with a black inner edge over wind circles. A sweep kick or horizontal slash ring (the same family as 064, laid flat).
+VFX_068	Ember blast: a small red-hot spark cluster, then a burst of dark-red sparks, embers and grey smoke puffs. A fire or explosive hit with a dirty, smoky finish.
+VFX_066	Diagonal ink ring swoosh (family of 064/065): a tilted white ring arc with an ink tip. A diagonal slash trail.
+VFX_067	Upright small ink ring (family of 064/065): a narrow vertical ring swoosh. A thrust or vertical cut accent.
+VFX_069	Comic impact star: a big flat white comic "POW" starburst with black jagged spikes behind, then a white and black cartoon smoke puff. Toon or comedic hit (Gear 5 style per your Luffy skill).
+VFX_070	Ground wind crater: a pale spiral of wind over a cracked ground spot, then a wide translucent smoke ring and drifting wind smoke. Low-contrast and soft; a landing or ground-pound with air pressure rather than light.
+VFX_071	Star flash to ink splat: a bright white cross-star lens flare with a light column, then a flat white ink splash burst with grey smoke flecks. A clean punch hit with a strong flash frame.
+VFX_072	Big white blast: a white-hot spiky core inside a glowing dome of light arcs with a black streak base, then white shard confetti and floating motes. A heavy energy hit or ult impact.
+VFX_073	Big earth slam: a huge white starburst with god-rays, then a spinning white smoke disc with rocks and a ring, then a lingering dirty smoke cloud with grey patches. The heaviest version of the 001/060 look; an ult landing.
+VFX_074	Wind aura (looping): soft white wind streams curling around a centre with small white wisps; it keeps swirling. A power-up or flight aura; attach it to a character with a Lifetime.
+VFX_075	Speed-line aura (looping): thin vertical black and white ink streak flickers that rise and flash. A dash, speed or "menacing" aura.
+VFX_076	Small wind wisps (looping aura): faint white wind curls and small flecks, building up over time. A subtle idle or charging aura; weak on its own.
+VFX_077	Cyan electric hit: a vertical white lightning slit that blows open into a spiky ring of black thorns around a white and cyan spark core. A lightning or electric punch (Killua style); very readable.
+VFX_078	Purple energy hit: a pink-violet diamond spark that bursts into a violet spike ring with a white core and dark spikes. Purple ki or cursed-energy hit (Gojo Purple, Frieza and so on).
+VFX_079	Golden sun burst: a bright yellow-orange core in a spiky flame ring, then a glassy orange ring holding spark motes that fade to embers. A fire, holy or Rengoku-style hit.
+VFX_080	Big flame shockwave: jagged orange flame arcs exploding outward around a burning core, then an orange ring full of embers and an ember cloud. A heavy fire impact or fire ult hit.
+VFX_081	Twin of 079 with a horizontal lens streak: a yellow core with a flame ring and a long orange flare line, fading to an ember ring. A fire hit with a cinematic flare.
+VFX_082	Comic POW (white): a big flat white comic starburst with a grey back layer, then a white spike ring of slivers. The same toon idea as 069, cleaner; Gear 5 or comedy hits.
+VFX_083	Dust cloud burst: a small white puff with flying debris, then a long rolling bank of white smoke clouds and wind slashes. Big landing, crash or knockback dust (it spreads wide; consider a bigger spacing).
+VFX_084	Blue star spark: a soft blue-violet glow orb with an eight-point star, then a small sparkle and a ring. A magic or ki ping, block flash or pickup sparkle.
+VFX_085	Ground shatter: a low white starburst flash skidding along the ground, then broken ground chunks and pale debris with a dark arc. A heavy ground slam or crater, smaller on screen than its numbers suggest.
+VFX_086	Shockwave punch: a big white flare fan and a white ring core blasting to one side with a wide pressure ring, then white rock chunks and motes fading. A heavy directional punch with a visible air-pressure wave; one of the best ult hits in the pack.
+VFX_087	Dome slam: a white upward flash, then a glowing half-dome of light arcs, then a misty dome with smoke. A big ground impact or barrier-burst.
+VFX_088	Mega slam: a blinding white ground flash with long light lances, ink dust and a long white horizon line, then a white explosion of shards with smoke and rock debris. The biggest single impact in the pack; an ult. One layer uses the broken texture (the hard horizontal white bar).
+VFX_089	Crater ring blast: a bright white jagged ring on the ground with a grey core and light spikes, then a big white smoke column rising inside the ring, then smoke drifting with debris. A ground-pound crater or meteor landing; very readable from above.
+VFX_090	White spike ring hit: a white puff ball that becomes a ring of white needle spikes with black thorn accents. A strong neutral M1 finisher.
+VFX_091	Twinkle: a soft white four-point star with small sparkles, gone almost at once. A pickup, "ding" or eye-glint accent; also usable as a UI-style world sparkle.
+VFX_092	Ground skid wall: white ink spike arches and a crashing white wave rising over black and white speed lines along the ground, with shards. A slide-stop, skid or ground-rush impact (it plays directionally).
+VFX_093	Soft ground wind crater (twin of 070): a pale spiral impact spot with wind slashes, then translucent wind clouds that dissolve.
+VFX_094	Lightning crash: a white flash over black spider-crack ink on the ground, then a huge white electric explosion of jagged lightning bolts, sparks and a ring. A thunder strike or lightning ult; it spans about 75 studs, so the frames overlap.
+VFX_095	Soft white flash: a fuzzy white starburst ball, then a faint glow ring. A gentle heal, block or ping flash; low-key.
+VFX_096	Twin of 073 (big earth slam): a white god-ray burst, a spinning smoke disc with rocks, then a dirty lingering smoke cloud.
