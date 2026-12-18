@@ -12,9 +12,16 @@ The pack has 96 effect templates and 5 weapon-trail templates (2,073 particle em
 - `assets/CombatVFXPack.rbxm`: the pack exactly as it was exported from Studio.
 - `reference/vfx-catalog.md`: every effect with its ID, a guessed kind, its colours, emitter count, particles per play and duration. Read this first when picking an effect.
 - `reference/vfx-catalog.json`: the same data plus texture asset IDs and showcase positions, for scripts.
+- `reference/vfx-breakdown.md`: the study of the pack. It covers how the effects are built, starting values per layer type, effect families, the most reused textures, and a layer-by-layer breakdown of every effect. Read it before building or tuning an effect of your own.
+- `reference/vfx-breakdown.json`: every layer of every effect with its role, timing and key settings.
+- `reference/vfx-timelines.png`: one chart showing when each layer type is visible in all 96 effects.
 - `scripts/VFXPlayer.lua`: client ModuleScript that plays a template by name.
 - `scripts/RenameTemplates.lua`: one-time Command Bar script that names the templates `VFX_001`… / `TRAIL_01`… to match the catalog.
-- `tools/rbxm_parse.py` and `tools/catalog.py`: rebuild the catalog after the pack changes. Run `python3 tools/rbxm_parse.py assets/CombatVFXPack.rbxm tree.json`, then `python3 tools/catalog.py tree.json reference/vfx-catalog.json reference/vfx-catalog.md`. They need `pip install lz4 zstandard`.
+- `tools/`: scripts that rebuild every reference file after the pack changes (they need `pip install lz4 zstandard matplotlib`):
+  1. `python3 tools/rbxm_parse.py assets/CombatVFXPack.rbxm tree.json`
+  2. `python3 tools/catalog.py tree.json reference/vfx-catalog.json reference/vfx-catalog.md`
+  3. `python3 tools/breakdown.py tree.json reference/vfx-catalog.json reference/vfx-breakdown.md reference/vfx-breakdown.json`
+  4. `python3 tools/timeline_chart.py reference/vfx-breakdown.json reference/vfx-timelines.png`
 
 ## One-time setup in Studio
 
@@ -60,13 +67,28 @@ VFXPlayer.Play("TRAIL_05", sword.Handle.CFrame, { AttachTo = sword.Handle, Lifet
 ## Picking an effect
 
 1. Open `reference/vfx-catalog.md` and filter by kind and colour.
-   - **small hit spark**: M1 / basic attack hits.
-   - **impact burst**: heavy hits, finishers, landing.
-   - **big impact / ultimate**: ults and awakening moves. These have 15 to 116 emitters, so play them only a few times at once.
-   - **smoke / dust**: dashes, ground slams, knockback landings.
-   - **beam / slash**: beam and slash moves.
+   - **light hit** (14): M1 / basic attack hits.
+   - **medium impact** (40): heavy hits, finishers, landings, ground slams.
+   - **heavy impact / ult** (35): ults and awakening moves. Some have more than 100 emitters, so only play a few at once.
+   - **aura / looping** (6): power-ups and charged states. These have Enabled layers, so attach them with `AttachTo` and give them a `Lifetime`.
+   - **slash / beam** (1): VFX_044, built from curved Beams.
+   Effects in the same family (`vfx-breakdown.md`, section 5) are one design in different colours or strengths.
 2. The kinds were guessed from emitter settings, not from the pack author. Preview before you commit: in Studio, drop `VFXPlayer.Play("VFX_0xx", workspace.SpawnLocation.CFrame + Vector3.yAxis * 5)` into a test script.
 3. When an effect turns out to be different from its listed kind, fix the row in `vfx-catalog.md` so the catalog keeps improving.
+
+## What the study found (use this when building your own effects)
+
+Full numbers are in `reference/vfx-breakdown.md`.
+
+- **Layers instead of particle count.** The median effect stacks about 15 layers, and each layer emits only 2 to 5 big particles.
+- **One frame, staggered lifetimes.** Nearly every layer fires at once. The phases come from lifetimes:
+  - flash: about 0.1 s
+  - shockwaves and sparks: 0.3 to 0.7 s
+  - smoke and debris: about 1 s
+- **No anticipation.** No effect has a wind-up. Charge-ups need their own layer, or another effect played before the hit.
+- **Dark layers.** Negative LightEmission (-1 to -5) on about 390 emitters gives the black contrast under bright cores.
+- **Flat sprites.** VelocityPerpendicular orientation with a near-zero Speed lays rings and crescents flat, aimed along the emission direction.
+- **Snap.** Drag stops fast bursts, Squash turns sprites into streaks, and the `TimeScale_*` attributes add a slow-motion moment.
 
 ## Performance rules
 

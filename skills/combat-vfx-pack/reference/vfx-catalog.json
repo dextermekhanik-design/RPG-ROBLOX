@@ -3,7 +3,7 @@
   {
    "id": "VFX_001",
    "index_in_folder": 8,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -65,7 +65,7 @@
   {
    "id": "VFX_002",
    "index_in_folder": 21,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -167,7 +167,7 @@
   {
    "id": "VFX_003",
    "index_in_folder": 20,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -219,7 +219,7 @@
   {
    "id": "VFX_004",
    "index_in_folder": 4,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "gray"
    ],
@@ -251,7 +251,7 @@
   {
    "id": "VFX_005",
    "index_in_folder": 71,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red"
    ],
@@ -297,7 +297,7 @@
   {
    "id": "VFX_006",
    "index_in_folder": 2,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "gray"
    ],
@@ -330,7 +330,7 @@
   {
    "id": "VFX_007",
    "index_in_folder": 72,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "orange",
     "green"
@@ -363,7 +363,7 @@
   {
    "id": "VFX_008",
    "index_in_folder": 18,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -404,7 +404,7 @@
   {
    "id": "VFX_009",
    "index_in_folder": 16,
-   "kind_guess": "impact burst",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -435,7 +435,7 @@
   {
    "id": "VFX_010",
    "index_in_folder": 48,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -466,7 +466,7 @@
   {
    "id": "VFX_011",
    "index_in_folder": 34,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "yellow"
    ],
@@ -515,7 +515,7 @@
   {
    "id": "VFX_012",
    "index_in_folder": 31,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -564,7 +564,7 @@
   {
    "id": "VFX_013",
    "index_in_folder": 24,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red"
    ],
@@ -613,7 +613,7 @@
   {
    "id": "VFX_014",
    "index_in_folder": 39,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -660,7 +660,7 @@
   {
    "id": "VFX_015",
    "index_in_folder": 58,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -707,7 +707,7 @@
   {
    "id": "VFX_016",
    "index_in_folder": 38,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -743,7 +743,7 @@
   {
    "id": "VFX_017",
    "index_in_folder": 64,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "medium impact",
    "palette": [
     "red",
     "orange"
@@ -786,7 +786,7 @@
   {
    "id": "VFX_018",
    "index_in_folder": 60,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -831,7 +831,7 @@
   {
    "id": "VFX_019",
    "index_in_folder": 17,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -876,7 +876,7 @@
   {
    "id": "VFX_020",
    "index_in_folder": 29,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -921,7 +921,7 @@
   {
    "id": "VFX_021",
    "index_in_folder": 59,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "medium impact",
    "palette": [
     "red",
     "orange"
@@ -964,7 +964,7 @@
   {
    "id": "VFX_022",
    "index_in_folder": 97,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -997,7 +997,7 @@
   {
    "id": "VFX_023",
    "index_in_folder": 51,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "orange"
    ],
@@ -1030,7 +1030,7 @@
   {
    "id": "VFX_024",
    "index_in_folder": 73,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "white"
    ],
@@ -1061,7 +1061,7 @@
   {
    "id": "VFX_025",
    "index_in_folder": 96,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "orange"
    ],
@@ -1092,7 +1092,7 @@
   {
    "id": "VFX_026",
    "index_in_folder": 61,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "orange"
    ],
@@ -1122,7 +1122,7 @@
   {
    "id": "VFX_027",
    "index_in_folder": 67,
-   "kind_guess": "impact burst",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -1151,7 +1151,7 @@
   {
    "id": "VFX_028",
    "index_in_folder": 28,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1189,7 +1189,7 @@
   {
    "id": "VFX_029",
    "index_in_folder": 19,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1227,7 +1227,7 @@
   {
    "id": "VFX_030",
    "index_in_folder": 53,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "orange"
    ],
@@ -1265,7 +1265,7 @@
   {
    "id": "VFX_031",
    "index_in_folder": 92,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -1292,7 +1292,7 @@
   {
    "id": "VFX_032",
    "index_in_folder": 91,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -1321,7 +1321,7 @@
   {
    "id": "VFX_033",
    "index_in_folder": 87,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -1360,7 +1360,7 @@
   {
    "id": "VFX_034",
    "index_in_folder": 33,
-   "kind_guess": "small hit spark",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -1389,7 +1389,7 @@
   {
    "id": "VFX_035",
    "index_in_folder": 74,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1433,7 +1433,7 @@
   {
    "id": "VFX_036",
    "index_in_folder": 79,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "orange"
    ],
@@ -1477,7 +1477,7 @@
   {
    "id": "VFX_037",
    "index_in_folder": 83,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "blue"
    ],
@@ -1521,7 +1521,7 @@
   {
    "id": "VFX_038",
    "index_in_folder": 22,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "orange",
     "red"
@@ -1563,7 +1563,7 @@
   {
    "id": "VFX_039",
    "index_in_folder": 32,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1601,7 +1601,7 @@
   {
    "id": "VFX_040",
    "index_in_folder": 80,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1642,7 +1642,7 @@
   {
    "id": "VFX_041",
    "index_in_folder": 89,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1681,7 +1681,7 @@
   {
    "id": "VFX_042",
    "index_in_folder": 23,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -1715,7 +1715,7 @@
   {
    "id": "VFX_043",
    "index_in_folder": 77,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "black"
    ],
@@ -1755,7 +1755,7 @@
   {
    "id": "VFX_044",
    "index_in_folder": 7,
-   "kind_guess": "beam / slash",
+   "kind_guess": "slash / beam",
    "palette": [
     "orange",
     "yellow"
@@ -1808,7 +1808,7 @@
   {
    "id": "VFX_045",
    "index_in_folder": 52,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -1851,7 +1851,7 @@
   {
    "id": "VFX_046",
    "index_in_folder": 68,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -1897,7 +1897,7 @@
   {
    "id": "VFX_047",
    "index_in_folder": 66,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -1932,7 +1932,7 @@
   {
    "id": "VFX_048",
    "index_in_folder": 37,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "gray"
    ],
@@ -1962,7 +1962,7 @@
   {
    "id": "VFX_049",
    "index_in_folder": 44,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -1994,7 +1994,7 @@
   {
    "id": "VFX_050",
    "index_in_folder": 85,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2026,7 +2026,7 @@
   {
    "id": "VFX_051",
    "index_in_folder": 15,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2077,7 +2077,7 @@
   {
    "id": "VFX_052",
    "index_in_folder": 25,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "white"
    ],
@@ -2105,7 +2105,7 @@
   {
    "id": "VFX_053",
    "index_in_folder": 45,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -2133,7 +2133,7 @@
   {
    "id": "VFX_054",
    "index_in_folder": 86,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2166,7 +2166,7 @@
   {
    "id": "VFX_055",
    "index_in_folder": 63,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "red"
    ],
@@ -2198,7 +2198,7 @@
   {
    "id": "VFX_056",
    "index_in_folder": 55,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red"
    ],
@@ -2262,7 +2262,7 @@
   {
    "id": "VFX_057",
    "index_in_folder": 13,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2294,7 +2294,7 @@
   {
    "id": "VFX_058",
    "index_in_folder": 70,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2326,7 +2326,7 @@
   {
    "id": "VFX_059",
    "index_in_folder": 94,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2358,7 +2358,7 @@
   {
    "id": "VFX_060",
    "index_in_folder": 76,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2420,7 +2420,7 @@
   {
    "id": "VFX_061",
    "index_in_folder": 75,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2452,7 +2452,7 @@
   {
    "id": "VFX_062",
    "index_in_folder": 42,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2484,7 +2484,7 @@
   {
    "id": "VFX_063",
    "index_in_folder": 12,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "gray"
    ],
@@ -2529,7 +2529,7 @@
   {
    "id": "VFX_064",
    "index_in_folder": 81,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2563,7 +2563,7 @@
   {
    "id": "VFX_065",
    "index_in_folder": 78,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2597,7 +2597,7 @@
   {
    "id": "VFX_066",
    "index_in_folder": 47,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2631,7 +2631,7 @@
   {
    "id": "VFX_067",
    "index_in_folder": 56,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -2665,7 +2665,7 @@
   {
    "id": "VFX_068",
    "index_in_folder": 11,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "red"
    ],
@@ -2708,7 +2708,7 @@
   {
    "id": "VFX_069",
    "index_in_folder": 69,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "white"
    ],
@@ -2736,7 +2736,7 @@
   {
    "id": "VFX_070",
    "index_in_folder": 84,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2779,7 +2779,7 @@
   {
    "id": "VFX_071",
    "index_in_folder": 9,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2829,7 +2829,7 @@
   {
    "id": "VFX_072",
    "index_in_folder": 14,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2893,7 +2893,7 @@
   {
    "id": "VFX_073",
    "index_in_folder": 43,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -2963,7 +2963,7 @@
   {
    "id": "VFX_074",
    "index_in_folder": 27,
-   "kind_guess": "beam / slash",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -3000,7 +3000,7 @@
   {
    "id": "VFX_075",
    "index_in_folder": 57,
-   "kind_guess": "small hit spark",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -3029,7 +3029,7 @@
   {
    "id": "VFX_076",
    "index_in_folder": 90,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -3062,7 +3062,7 @@
   {
    "id": "VFX_077",
    "index_in_folder": 62,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "cyan"
    ],
@@ -3094,7 +3094,7 @@
   {
    "id": "VFX_078",
    "index_in_folder": 26,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "purple"
    ],
@@ -3128,7 +3128,7 @@
   {
    "id": "VFX_079",
    "index_in_folder": 93,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red",
     "orange"
@@ -3189,7 +3189,7 @@
   {
    "id": "VFX_080",
    "index_in_folder": 30,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red",
     "orange"
@@ -3232,7 +3232,7 @@
   {
    "id": "VFX_081",
    "index_in_folder": 88,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "red",
     "orange"
@@ -3293,7 +3293,7 @@
   {
    "id": "VFX_082",
    "index_in_folder": 5,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -3329,7 +3329,7 @@
   {
    "id": "VFX_083",
    "index_in_folder": 35,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3373,7 +3373,7 @@
   {
    "id": "VFX_084",
    "index_in_folder": 49,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "blue"
    ],
@@ -3412,7 +3412,7 @@
   {
    "id": "VFX_085",
    "index_in_folder": 3,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3473,7 +3473,7 @@
   {
    "id": "VFX_086",
    "index_in_folder": 40,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3519,7 +3519,7 @@
   {
    "id": "VFX_087",
    "index_in_folder": 6,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3594,7 +3594,7 @@
   {
    "id": "VFX_088",
    "index_in_folder": 46,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3684,7 +3684,7 @@
   {
    "id": "VFX_089",
    "index_in_folder": 82,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3730,7 +3730,7 @@
   {
    "id": "VFX_090",
    "index_in_folder": 41,
-   "kind_guess": "small hit spark",
+   "kind_guess": "light hit",
    "palette": [
     "white"
    ],
@@ -3760,7 +3760,7 @@
   {
    "id": "VFX_091",
    "index_in_folder": 54,
-   "kind_guess": "impact burst",
+   "kind_guess": "aura / looping",
    "palette": [
     "white"
    ],
@@ -3796,7 +3796,7 @@
   {
    "id": "VFX_092",
    "index_in_folder": 10,
-   "kind_guess": "impact burst",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -3832,7 +3832,7 @@
   {
    "id": "VFX_093",
    "index_in_folder": 95,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3875,7 +3875,7 @@
   {
    "id": "VFX_094",
    "index_in_folder": 50,
-   "kind_guess": "impact burst",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
@@ -3916,7 +3916,7 @@
   {
    "id": "VFX_095",
    "index_in_folder": 36,
-   "kind_guess": "smoke / dust",
+   "kind_guess": "medium impact",
    "palette": [
     "white"
    ],
@@ -3957,7 +3957,7 @@
   {
    "id": "VFX_096",
    "index_in_folder": 65,
-   "kind_guess": "big impact / ultimate",
+   "kind_guess": "heavy impact / ult",
    "palette": [
     "white"
    ],
